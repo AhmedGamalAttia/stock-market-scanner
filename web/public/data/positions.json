@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T06:14:09+00:00",
+  "updated": "2026-12-04T22:56:57+00:00",
   "positions": [
     {
       "id": "UEFM-2026-09-29",
@@ -27,13 +27,13 @@
       "shares_open": 3,
       "risk_egp": 334.92,
       "max_hold": null,
-      "bars_held": 44,
+      "bars_held": 45,
       "high_water": 550.0,
       "exits": [],
       "pending_exit": null,
-      "last_evaluated": "2026-12-02",
-      "last_close": 473.17,
-      "unrealized_pnl": -114.55,
+      "last_evaluated": "2026-12-03",
+      "last_close": 473.03,
+      "unrealized_pnl": -114.97,
       "unrealized_r": -0.34,
       "note_ar": "مركز مفتوح"
     },
@@ -63,7 +63,7 @@
       "shares_open": 89,
       "risk_egp": 397.98,
       "max_hold": null,
-      "bars_held": 19,
+      "bars_held": 20,
       "high_water": 22.030000686645508,
       "exits": [
         {
@@ -74,10 +74,10 @@
         }
       ],
       "pending_exit": null,
-      "last_evaluated": "2026-12-02",
-      "last_close": 21.89,
-      "unrealized_pnl": 273.17,
-      "unrealized_r": 0.69,
+      "last_evaluated": "2026-12-03",
+      "last_close": 21.0,
+      "unrealized_pnl": 194.27,
+      "unrealized_r": 0.49,
       "note_ar": "تحقق الهدف 1 — بيع جزء من المركز"
     },
     {
@@ -106,14 +106,14 @@
       "shares_open": 21,
       "risk_egp": 384.09,
       "max_hold": null,
-      "bars_held": 16,
+      "bars_held": 17,
       "high_water": 123.44999694824219,
       "exits": [],
       "pending_exit": null,
-      "last_evaluated": "2026-12-02",
-      "last_close": 119.32,
-      "unrealized_pnl": -31.86,
-      "unrealized_r": -0.08,
+      "last_evaluated": "2026-12-03",
+      "last_close": 115.96,
+      "unrealized_pnl": -102.14,
+      "unrealized_r": -0.27,
       "note_ar": "مركز مفتوح"
     },
     {
@@ -142,14 +142,14 @@
       "shares_open": 59,
       "risk_egp": 397.66,
       "max_hold": null,
-      "bars_held": 15,
+      "bars_held": 16,
       "high_water": 50.439998626708984,
       "exits": [],
       "pending_exit": null,
-      "last_evaluated": "2026-12-02",
-      "last_close": 47.8,
-      "unrealized_pnl": -167.04,
-      "unrealized_r": -0.42,
+      "last_evaluated": "2026-12-03",
+      "last_close": 47.6,
+      "unrealized_pnl": -178.79,
+      "unrealized_r": -0.45,
       "note_ar": "مركز مفتوح"
     },
     {
@@ -178,14 +178,14 @@
       "shares_open": 65,
       "risk_egp": 395.85,
       "max_hold": null,
-      "bars_held": 14,
+      "bars_held": 15,
       "high_water": 40.11000061035156,
       "exits": [],
       "pending_exit": null,
-      "last_evaluated": "2026-12-02",
-      "last_close": 38.7,
-      "unrealized_pnl": -54.91,
-      "unrealized_r": -0.14,
+      "last_evaluated": "2026-12-03",
+      "last_close": 38.55,
+      "unrealized_pnl": -64.62,
+      "unrealized_r": -0.16,
       "note_ar": "مركز مفتوح"
     },
     {
@@ -214,14 +214,14 @@
       "shares_open": 18,
       "risk_egp": 395.64,
       "max_hold": null,
-      "bars_held": 12,
+      "bars_held": 13,
       "high_water": 147.0,
       "exits": [],
       "pending_exit": null,
-      "last_evaluated": "2026-12-02",
-      "last_close": 132.49,
-      "unrealized_pnl": -198.72,
-      "unrealized_r": -0.5,
+      "last_evaluated": "2026-12-03",
+      "last_close": 130.72,
+      "unrealized_pnl": -230.45,
+      "unrealized_r": -0.58,
       "note_ar": "مركز مفتوح"
     }
   ]
