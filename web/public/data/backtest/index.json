@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-27T16:19:19+00:00",
+  "generated_at": "2026-12-04T14:28:50+00:00",
   "period": {
     "from": "2021-08-29",
-    "to": "2026-11-26",
-    "in_sample_until": "2025-05-11"
+    "to": "2026-12-02",
+    "in_sample_until": "2025-05-13"
   },
   "selection_rule": "اختيار مثبّت يدوياً: kalman_ma200 (استقرار ونسبة نجاح أعلى للمبتدئ) — الاختيار التلقائى بالعائد/التراجع كان: kalman_ride",
   "recommended": "kalman_ma200",
@@ -12,34 +12,34 @@
       "strategy": "current_scoring",
       "label_ar": "نظام النقاط (اختراق + MACD + تقاطع ذهبى)",
       "full": {
-        "n_trades": 1227,
-        "win_rate": 0.5175,
-        "avg_r": 0.069,
+        "n_trades": 1228,
+        "win_rate": 0.5179,
+        "avg_r": 0.071,
         "profit_factor": 1.15,
-        "total_pnl": 25357.96
+        "total_pnl": 25859.25
       },
       "out_of_sample": {
-        "n_trades": 372,
-        "win_rate": 0.5081,
-        "avg_r": -0.01,
-        "profit_factor": 1.05,
-        "total_pnl": 2291.81
+        "n_trades": 373,
+        "win_rate": 0.5094,
+        "avg_r": -0.005,
+        "profit_factor": 1.06,
+        "total_pnl": 2793.13
       },
       "portfolio_full": {
-        "total_pnl": 4030.21,
-        "cagr_pct": 0.0364,
+        "total_pnl": 4531.55,
+        "cagr_pct": 0.0404,
         "max_drawdown_pct": 0.3414,
-        "n_trades": 521,
+        "n_trades": 522,
         "skipped_signals": 706
       },
       "portfolio_oos": {
-        "total_pnl": 1315.98,
-        "cagr_pct": 0.0433,
+        "total_pnl": 1817.3,
+        "cagr_pct": 0.0585,
         "max_drawdown_pct": 0.2191,
-        "n_trades": 162,
+        "n_trades": 163,
         "skipped_signals": 210
       },
-      "oos_calmar": 0.2
+      "oos_calmar": 0.27
     },
     {
       "strategy": "kalman_supertrend",
@@ -49,7 +49,7 @@
         "win_rate": 0.5985,
         "avg_r": 0.171,
         "profit_factor": 1.64,
-        "total_pnl": 28313.55
+        "total_pnl": 28313.6
       },
       "out_of_sample": {
         "n_trades": 132,
@@ -59,7 +59,7 @@
         "total_pnl": 3582.73
       },
       "portfolio_full": {
-        "total_pnl": 7665.75,
+        "total_pnl": 7665.77,
         "cagr_pct": 0.0666,
         "max_drawdown_pct": 0.1036,
         "n_trades": 149,
@@ -82,7 +82,7 @@
         "win_rate": 0.6288,
         "avg_r": 0.228,
         "profit_factor": 1.93,
-        "total_pnl": 23985.19
+        "total_pnl": 23985.24
       },
       "out_of_sample": {
         "n_trades": 98,
@@ -92,7 +92,7 @@
         "total_pnl": 3060.55
       },
       "portfolio_full": {
-        "total_pnl": 11513.55,
+        "total_pnl": 11513.57,
         "cagr_pct": 0.1106,
         "max_drawdown_pct": 0.0889,
         "n_trades": 131,
@@ -115,7 +115,7 @@
         "win_rate": 0.4581,
         "avg_r": 1.062,
         "profit_factor": 3.82,
-        "total_pnl": 166511.0
+        "total_pnl": 166511.03
       },
       "out_of_sample": {
         "n_trades": 132,
