@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T14:28:50+00:00",
+  "generated_at": "2026-12-11T22:59:33+00:00",
   "period": {
     "from": "2021-08-29",
-    "to": "2026-12-02",
-    "in_sample_until": "2025-05-13"
+    "to": "2026-12-10",
+    "in_sample_until": "2025-05-20"
   },
   "selection_rule": "اختيار مثبّت يدوياً: kalman_ma200 (استقرار ونسبة نجاح أعلى للمبتدئ) — الاختيار التلقائى بالعائد/التراجع كان: kalman_ride",
   "recommended": "kalman_ma200",
@@ -12,34 +12,34 @@
       "strategy": "current_scoring",
       "label_ar": "نظام النقاط (اختراق + MACD + تقاطع ذهبى)",
       "full": {
-        "n_trades": 1228,
-        "win_rate": 0.5179,
-        "avg_r": 0.071,
-        "profit_factor": 1.15,
-        "total_pnl": 25859.25
+        "n_trades": 1230,
+        "win_rate": 0.5171,
+        "avg_r": 0.069,
+        "profit_factor": 1.14,
+        "total_pnl": 25157.55
       },
       "out_of_sample": {
-        "n_trades": 373,
-        "win_rate": 0.5094,
-        "avg_r": -0.005,
-        "profit_factor": 1.06,
-        "total_pnl": 2793.13
+        "n_trades": 374,
+        "win_rate": 0.508,
+        "avg_r": -0.008,
+        "profit_factor": 1.05,
+        "total_pnl": 2415.33
       },
       "portfolio_full": {
-        "total_pnl": 4531.55,
-        "cagr_pct": 0.0404,
+        "total_pnl": 3829.9,
+        "cagr_pct": 0.0344,
         "max_drawdown_pct": 0.3414,
-        "n_trades": 522,
+        "n_trades": 524,
         "skipped_signals": 706
       },
       "portfolio_oos": {
-        "total_pnl": 1817.3,
-        "cagr_pct": 0.0585,
-        "max_drawdown_pct": 0.2191,
-        "n_trades": 163,
+        "total_pnl": 1363.25,
+        "cagr_pct": 0.0435,
+        "max_drawdown_pct": 0.2244,
+        "n_trades": 164,
         "skipped_signals": 210
       },
-      "oos_calmar": 0.27
+      "oos_calmar": 0.19
     },
     {
       "strategy": "kalman_supertrend",
@@ -49,7 +49,7 @@
         "win_rate": 0.5985,
         "avg_r": 0.171,
         "profit_factor": 1.64,
-        "total_pnl": 28313.6
+        "total_pnl": 28313.62
       },
       "out_of_sample": {
         "n_trades": 132,
@@ -115,7 +115,7 @@
         "win_rate": 0.4581,
         "avg_r": 1.062,
         "profit_factor": 3.82,
-        "total_pnl": 166511.03
+        "total_pnl": 166511.07
       },
       "out_of_sample": {
         "n_trades": 132,
