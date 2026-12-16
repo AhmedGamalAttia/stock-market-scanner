@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T07:36:13+00:00",
+  "updated": "2026-12-16T08:58:33+00:00",
   "positions": [
     {
       "id": "UEFM-2026-09-29",
@@ -27,11 +27,11 @@
       "shares_open": 3,
       "risk_egp": 334.92,
       "max_hold": null,
-      "bars_held": 52,
+      "bars_held": 53,
       "high_water": 550.0,
       "exits": [],
       "pending_exit": null,
-      "last_evaluated": "2026-12-14",
+      "last_evaluated": "2026-12-15",
       "last_close": 459.83,
       "unrealized_pnl": -154.41,
       "unrealized_r": -0.46,
@@ -63,7 +63,7 @@
       "shares_open": 89,
       "risk_egp": 397.98,
       "max_hold": null,
-      "bars_held": 27,
+      "bars_held": 28,
       "high_water": 22.030000686645508,
       "exits": [
         {
@@ -74,47 +74,11 @@
         }
       ],
       "pending_exit": null,
-      "last_evaluated": "2026-12-14",
-      "last_close": 21.2,
-      "unrealized_pnl": 212.0,
-      "unrealized_r": 0.53,
+      "last_evaluated": "2026-12-15",
+      "last_close": 21.39,
+      "unrealized_pnl": 228.85,
+      "unrealized_r": 0.58,
       "note_ar": "تحقق الهدف 1 — بيع جزء من المركز"
-    },
-    {
-      "id": "SWDY-2026-11-09",
-      "symbol": "SWDY",
-      "name_ar": "السويدى اليكتريك",
-      "strategy": "kalman_ma200",
-      "signal_date": "2026-11-09",
-      "status": "open",
-      "entry_ref": 120.36,
-      "entry": 120.36,
-      "entry_date": "2026-11-10",
-      "stop": 102.07,
-      "initial_stop": 102.07,
-      "tps": [
-        129.51,
-        138.65,
-        147.8
-      ],
-      "tp_hit": [
-        false,
-        false,
-        false
-      ],
-      "shares": 21,
-      "shares_open": 21,
-      "risk_egp": 384.09,
-      "max_hold": null,
-      "bars_held": 24,
-      "high_water": 123.44999694824219,
-      "exits": [],
-      "pending_exit": "trend_flip",
-      "last_evaluated": "2026-12-14",
-      "last_close": 107.55,
-      "unrealized_pnl": -278.04,
-      "unrealized_r": -0.72,
-      "note_ar": "⚠️ انقلب الاتجاه — اخرج غداً عند الافتتاح"
     },
     {
       "id": "ADIB-2026-11-10",
@@ -142,14 +106,14 @@
       "shares_open": 59,
       "risk_egp": 397.66,
       "max_hold": null,
-      "bars_held": 23,
+      "bars_held": 24,
       "high_water": 50.439998626708984,
       "exits": [],
       "pending_exit": null,
-      "last_evaluated": "2026-12-14",
-      "last_close": 45.2,
-      "unrealized_pnl": -319.83,
-      "unrealized_r": -0.8,
+      "last_evaluated": "2026-12-15",
+      "last_close": 45.5,
+      "unrealized_pnl": -302.2,
+      "unrealized_r": -0.76,
       "note_ar": "مركز مفتوح"
     },
     {
@@ -178,14 +142,14 @@
       "shares_open": 65,
       "risk_egp": 395.85,
       "max_hold": null,
-      "bars_held": 22,
+      "bars_held": 23,
       "high_water": 40.11000061035156,
       "exits": [],
       "pending_exit": null,
-      "last_evaluated": "2026-12-14",
-      "last_close": 36.78,
-      "unrealized_pnl": -179.21,
-      "unrealized_r": -0.45,
+      "last_evaluated": "2026-12-15",
+      "last_close": 36.51,
+      "unrealized_pnl": -196.69,
+      "unrealized_r": -0.5,
       "note_ar": "مركز مفتوح"
     },
     {
@@ -214,14 +178,14 @@
       "shares_open": 18,
       "risk_egp": 395.64,
       "max_hold": null,
-      "bars_held": 20,
+      "bars_held": 21,
       "high_water": 147.0,
       "exits": [],
       "pending_exit": null,
-      "last_evaluated": "2026-12-14",
-      "last_close": 136.0,
-      "unrealized_pnl": -135.79,
-      "unrealized_r": -0.34,
+      "last_evaluated": "2026-12-15",
+      "last_close": 136.9,
+      "unrealized_pnl": -119.66,
+      "unrealized_r": -0.3,
       "note_ar": "مركز مفتوح"
     }
   ]

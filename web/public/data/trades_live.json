@@ -1215,5 +1215,54 @@
     "realized_pnl": -317.47,
     "realized_r": -0.795,
     "exit_price": 4.93
+  },
+  {
+    "id": "SWDY-2026-11-09",
+    "symbol": "SWDY",
+    "name_ar": "السويدى اليكتريك",
+    "strategy": "kalman_ma200",
+    "signal_date": "2026-11-09",
+    "status": "closed",
+    "entry_ref": 120.36,
+    "entry": 120.36,
+    "entry_date": "2026-11-10",
+    "stop": 102.07,
+    "initial_stop": 102.07,
+    "tps": [
+      129.51,
+      138.65,
+      147.8
+    ],
+    "tp_hit": [
+      false,
+      false,
+      false
+    ],
+    "shares": 21,
+    "shares_open": 0,
+    "risk_egp": 384.09,
+    "max_hold": null,
+    "bars_held": 24,
+    "high_water": 123.44999694824219,
+    "exits": [
+      {
+        "date": "2026-12-15",
+        "price": 107.55,
+        "shares": 21,
+        "reason": "trend_flip"
+      }
+    ],
+    "pending_exit": null,
+    "last_evaluated": "2026-12-15",
+    "last_close": 107.3,
+    "unrealized_pnl": -278.04,
+    "unrealized_r": -0.72,
+    "note_ar": "انقلب الاتجاه لهابط",
+    "closed_date": "2026-12-15",
+    "reason": "trend_flip",
+    "reason_ar": "انقلب الاتجاه لهابط",
+    "realized_pnl": -288.15,
+    "realized_r": -0.75,
+    "exit_price": 107.55
   }
 ]
