@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T22:58:19+00:00",
+  "updated": "2026-12-18T11:31:55+00:00",
   "positions": [
     {
       "id": "UEFM-2026-09-29",
@@ -27,15 +27,15 @@
       "shares_open": 3,
       "risk_egp": 334.92,
       "max_hold": null,
-      "bars_held": 54,
+      "bars_held": 55,
       "high_water": 550.0,
       "exits": [],
-      "pending_exit": null,
-      "last_evaluated": "2026-12-16",
-      "last_close": 461.09,
-      "unrealized_pnl": -150.64,
-      "unrealized_r": -0.45,
-      "note_ar": "مركز مفتوح"
+      "pending_exit": "trend_flip",
+      "last_evaluated": "2026-12-17",
+      "last_close": 445.26,
+      "unrealized_pnl": -197.94,
+      "unrealized_r": -0.59,
+      "note_ar": "⚠️ انقلب الاتجاه — اخرج غداً عند الافتتاح"
     },
     {
       "id": "EFID-2026-11-04",
@@ -63,7 +63,7 @@
       "shares_open": 89,
       "risk_egp": 397.98,
       "max_hold": null,
-      "bars_held": 29,
+      "bars_held": 30,
       "high_water": 22.030000686645508,
       "exits": [
         {
@@ -74,47 +74,11 @@
         }
       ],
       "pending_exit": null,
-      "last_evaluated": "2026-12-16",
-      "last_close": 20.9,
-      "unrealized_pnl": 185.41,
-      "unrealized_r": 0.47,
+      "last_evaluated": "2026-12-17",
+      "last_close": 21.6,
+      "unrealized_pnl": 247.46,
+      "unrealized_r": 0.62,
       "note_ar": "تحقق الهدف 1 — بيع جزء من المركز"
-    },
-    {
-      "id": "ADIB-2026-11-10",
-      "symbol": "ADIB",
-      "name_ar": "مصرف ابوظبى الاسلامى",
-      "strategy": "kalman_ma200",
-      "signal_date": "2026-11-10",
-      "status": "open",
-      "entry_ref": 50.44,
-      "entry": 50.44,
-      "entry_date": "2026-11-11",
-      "stop": 43.7,
-      "initial_stop": 43.7,
-      "tps": [
-        53.81,
-        57.18,
-        60.56
-      ],
-      "tp_hit": [
-        false,
-        false,
-        false
-      ],
-      "shares": 59,
-      "shares_open": 59,
-      "risk_egp": 397.66,
-      "max_hold": null,
-      "bars_held": 25,
-      "high_water": 50.439998626708984,
-      "exits": [],
-      "pending_exit": "trend_flip",
-      "last_evaluated": "2026-12-16",
-      "last_close": 44.32,
-      "unrealized_pnl": -371.54,
-      "unrealized_r": -0.93,
-      "note_ar": "⚠️ انقلب الاتجاه — اخرج غداً عند الافتتاح"
     },
     {
       "id": "CIRA-2026-11-11",
@@ -142,14 +106,14 @@
       "shares_open": 65,
       "risk_egp": 395.85,
       "max_hold": null,
-      "bars_held": 24,
+      "bars_held": 25,
       "high_water": 40.11000061035156,
       "exits": [],
       "pending_exit": null,
-      "last_evaluated": "2026-12-16",
-      "last_close": 36.23,
-      "unrealized_pnl": -214.82,
-      "unrealized_r": -0.54,
+      "last_evaluated": "2026-12-17",
+      "last_close": 35.96,
+      "unrealized_pnl": -232.3,
+      "unrealized_r": -0.59,
       "note_ar": "مركز مفتوح"
     },
     {
@@ -178,14 +142,14 @@
       "shares_open": 18,
       "risk_egp": 395.64,
       "max_hold": null,
-      "bars_held": 22,
+      "bars_held": 23,
       "high_water": 147.0,
       "exits": [],
       "pending_exit": null,
-      "last_evaluated": "2026-12-16",
-      "last_close": 137.5,
-      "unrealized_pnl": -108.9,
-      "unrealized_r": -0.28,
+      "last_evaluated": "2026-12-17",
+      "last_close": 143.0,
+      "unrealized_pnl": -10.3,
+      "unrealized_r": -0.03,
       "note_ar": "مركز مفتوح"
     }
   ]

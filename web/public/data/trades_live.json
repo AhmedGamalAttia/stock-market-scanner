@@ -1264,5 +1264,54 @@
     "realized_pnl": -288.15,
     "realized_r": -0.75,
     "exit_price": 107.55
+  },
+  {
+    "id": "ADIB-2026-11-10",
+    "symbol": "ADIB",
+    "name_ar": "مصرف ابوظبى الاسلامى",
+    "strategy": "kalman_ma200",
+    "signal_date": "2026-11-10",
+    "status": "closed",
+    "entry_ref": 50.44,
+    "entry": 50.44,
+    "entry_date": "2026-11-11",
+    "stop": 43.7,
+    "initial_stop": 43.7,
+    "tps": [
+      53.81,
+      57.18,
+      60.56
+    ],
+    "tp_hit": [
+      false,
+      false,
+      false
+    ],
+    "shares": 59,
+    "shares_open": 0,
+    "risk_egp": 397.66,
+    "max_hold": null,
+    "bars_held": 25,
+    "high_water": 50.439998626708984,
+    "exits": [
+      {
+        "date": "2026-12-17",
+        "price": 44.32,
+        "shares": 59,
+        "reason": "trend_flip"
+      }
+    ],
+    "pending_exit": null,
+    "last_evaluated": "2026-12-17",
+    "last_close": 46.25,
+    "unrealized_pnl": -371.54,
+    "unrealized_r": -0.93,
+    "note_ar": "انقلب الاتجاه لهابط",
+    "closed_date": "2026-12-17",
+    "reason": "trend_flip",
+    "reason_ar": "انقلب الاتجاه لهابط",
+    "realized_pnl": -383.44,
+    "realized_r": -0.964,
+    "exit_price": 44.32
   }
 ]

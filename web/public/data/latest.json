@@ -1,40 +1,10 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-17T22:58:19+00:00",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-18T11:31:55+00:00",
   "strategy": "kalman_ma200",
   "strategy_label_ar": "كالمان سوبرترند + فلتر متوسط 200",
   "buys": [],
   "holds": [
-    {
-      "id": "ADIB-2026-11-10",
-      "symbol": "ADIB",
-      "name_ar": "مصرف ابوظبى الاسلامى",
-      "status": "open",
-      "signal_date": "2026-11-10",
-      "entry_date": "2026-11-11",
-      "entry": 50.44,
-      "stop": 43.7,
-      "tps": [
-        53.81,
-        57.18,
-        60.56
-      ],
-      "tp_hit": [
-        false,
-        false,
-        false
-      ],
-      "shares": 59,
-      "shares_open": 59,
-      "last_close": 44.32,
-      "change_pct": -12.13,
-      "stop_distance_pct": 1.4,
-      "unrealized_pnl": -371.54,
-      "unrealized_r": -0.93,
-      "bars_held": 25,
-      "pending_exit": "trend_flip",
-      "note_ar": "⚠️ انقلب الاتجاه — اخرج غداً عند الافتتاح"
-    },
     {
       "id": "CIRA-2026-11-11",
       "symbol": "CIRA",
@@ -56,12 +26,12 @@
       ],
       "shares": 65,
       "shares_open": 65,
-      "last_close": 36.23,
-      "change_pct": -8.02,
-      "stop_distance_pct": 8.09,
-      "unrealized_pnl": -214.82,
-      "unrealized_r": -0.54,
-      "bars_held": 24,
+      "last_close": 35.96,
+      "change_pct": -8.71,
+      "stop_distance_pct": 7.4,
+      "unrealized_pnl": -232.3,
+      "unrealized_r": -0.59,
+      "bars_held": 25,
       "pending_exit": null,
       "note_ar": "مركز مفتوح"
     },
@@ -86,12 +56,12 @@
       ],
       "shares": 134,
       "shares_open": 89,
-      "last_close": 20.9,
-      "change_pct": 7.73,
-      "stop_distance_pct": 21.39,
-      "unrealized_pnl": 185.41,
-      "unrealized_r": 0.47,
-      "bars_held": 29,
+      "last_close": 21.6,
+      "change_pct": 11.34,
+      "stop_distance_pct": 23.94,
+      "unrealized_pnl": 247.46,
+      "unrealized_r": 0.62,
+      "bars_held": 30,
       "pending_exit": null,
       "note_ar": "تحقق الهدف 1 — بيع جزء من المركز"
     },
@@ -116,12 +86,12 @@
       ],
       "shares": 18,
       "shares_open": 18,
-      "last_close": 137.5,
-      "change_pct": -3.85,
-      "stop_distance_pct": 11.99,
-      "unrealized_pnl": -108.9,
-      "unrealized_r": -0.28,
-      "bars_held": 22,
+      "last_close": 143.0,
+      "change_pct": 0.0,
+      "stop_distance_pct": 15.37,
+      "unrealized_pnl": -10.3,
+      "unrealized_r": -0.03,
+      "bars_held": 23,
       "pending_exit": null,
       "note_ar": "مركز مفتوح"
     },
@@ -146,15 +116,35 @@
       ],
       "shares": 3,
       "shares_open": 3,
-      "last_close": 461.09,
-      "change_pct": -9.49,
-      "stop_distance_pct": 13.72,
-      "unrealized_pnl": -150.64,
-      "unrealized_r": -0.45,
-      "bars_held": 54,
-      "pending_exit": null,
-      "note_ar": "مركز مفتوح"
+      "last_close": 445.26,
+      "change_pct": -12.6,
+      "stop_distance_pct": 10.65,
+      "unrealized_pnl": -197.94,
+      "unrealized_r": -0.59,
+      "bars_held": 55,
+      "pending_exit": "trend_flip",
+      "note_ar": "⚠️ انقلب الاتجاه — اخرج غداً عند الافتتاح"
     }
   ],
-  "exits": []
+  "exits": [
+    {
+      "id": "ADIB-2026-11-10",
+      "symbol": "ADIB",
+      "name_ar": "مصرف ابوظبى الاسلامى",
+      "entry_date": "2026-11-11",
+      "entry": 50.44,
+      "exit_date": "2026-12-17",
+      "exit_price": 44.32,
+      "reason": "trend_flip",
+      "reason_ar": "انقلب الاتجاه لهابط",
+      "realized_pnl": -383.44,
+      "realized_r": -0.964,
+      "bars_held": 25,
+      "tp_hit": [
+        false,
+        false,
+        false
+      ]
+    }
+  ]
 }
