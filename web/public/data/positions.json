@@ -1,42 +1,6 @@
 {
-  "updated": "2026-12-20T22:40:33+00:00",
+  "updated": "2026-12-21T13:25:26+00:00",
   "positions": [
-    {
-      "id": "UEFM-2026-09-29",
-      "symbol": "UEFM",
-      "name_ar": "صعيد مصر لمطاحن الدقيق",
-      "strategy": "kalman_ma200",
-      "signal_date": "2026-09-29",
-      "status": "open",
-      "entry_ref": 509.46,
-      "entry": 509.46,
-      "entry_date": "2026-09-30",
-      "stop": 397.82,
-      "initial_stop": 397.82,
-      "tps": [
-        565.28,
-        621.1,
-        676.91
-      ],
-      "tp_hit": [
-        false,
-        false,
-        false
-      ],
-      "shares": 3,
-      "shares_open": 3,
-      "risk_egp": 334.92,
-      "max_hold": null,
-      "bars_held": 55,
-      "high_water": 550.0,
-      "exits": [],
-      "pending_exit": "trend_flip",
-      "last_evaluated": "2026-12-17",
-      "last_close": 445.26,
-      "unrealized_pnl": -197.94,
-      "unrealized_r": -0.59,
-      "note_ar": "⚠️ انقلب الاتجاه — اخرج غداً عند الافتتاح"
-    },
     {
       "id": "EFID-2026-11-04",
       "symbol": "EFID",
@@ -63,7 +27,7 @@
       "shares_open": 89,
       "risk_egp": 397.98,
       "max_hold": null,
-      "bars_held": 30,
+      "bars_held": 31,
       "high_water": 22.030000686645508,
       "exits": [
         {
@@ -74,7 +38,7 @@
         }
       ],
       "pending_exit": null,
-      "last_evaluated": "2026-12-17",
+      "last_evaluated": "2026-12-20",
       "last_close": 21.6,
       "unrealized_pnl": 247.46,
       "unrealized_r": 0.62,
@@ -106,14 +70,14 @@
       "shares_open": 65,
       "risk_egp": 395.85,
       "max_hold": null,
-      "bars_held": 25,
+      "bars_held": 26,
       "high_water": 40.11000061035156,
       "exits": [],
       "pending_exit": null,
-      "last_evaluated": "2026-12-17",
-      "last_close": 35.96,
-      "unrealized_pnl": -232.3,
-      "unrealized_r": -0.59,
+      "last_evaluated": "2026-12-20",
+      "last_close": 37.23,
+      "unrealized_pnl": -150.08,
+      "unrealized_r": -0.38,
       "note_ar": "مركز مفتوح"
     },
     {
@@ -142,14 +106,14 @@
       "shares_open": 18,
       "risk_egp": 395.64,
       "max_hold": null,
-      "bars_held": 23,
+      "bars_held": 24,
       "high_water": 147.0,
       "exits": [],
       "pending_exit": null,
-      "last_evaluated": "2026-12-17",
-      "last_close": 143.0,
-      "unrealized_pnl": -10.3,
-      "unrealized_r": -0.03,
+      "last_evaluated": "2026-12-20",
+      "last_close": 145.51,
+      "unrealized_pnl": 34.7,
+      "unrealized_r": 0.09,
       "note_ar": "مركز مفتوح"
     }
   ]

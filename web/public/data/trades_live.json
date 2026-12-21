@@ -1313,5 +1313,54 @@
     "realized_pnl": -383.44,
     "realized_r": -0.964,
     "exit_price": 44.32
+  },
+  {
+    "id": "UEFM-2026-09-29",
+    "symbol": "UEFM",
+    "name_ar": "صعيد مصر لمطاحن الدقيق",
+    "strategy": "kalman_ma200",
+    "signal_date": "2026-09-29",
+    "status": "closed",
+    "entry_ref": 509.46,
+    "entry": 509.46,
+    "entry_date": "2026-09-30",
+    "stop": 397.82,
+    "initial_stop": 397.82,
+    "tps": [
+      565.28,
+      621.1,
+      676.91
+    ],
+    "tp_hit": [
+      false,
+      false,
+      false
+    ],
+    "shares": 3,
+    "shares_open": 0,
+    "risk_egp": 334.92,
+    "max_hold": null,
+    "bars_held": 55,
+    "high_water": 550.0,
+    "exits": [
+      {
+        "date": "2026-12-20",
+        "price": 445.26,
+        "shares": 3,
+        "reason": "trend_flip"
+      }
+    ],
+    "pending_exit": null,
+    "last_evaluated": "2026-12-20",
+    "last_close": 461.28,
+    "unrealized_pnl": -197.94,
+    "unrealized_r": -0.59,
+    "note_ar": "انقلب الاتجاه لهابط",
+    "closed_date": "2026-12-20",
+    "reason": "trend_flip",
+    "reason_ar": "انقلب الاتجاه لهابط",
+    "realized_pnl": -204.06,
+    "realized_r": -0.609,
+    "exit_price": 445.26
   }
 ]
