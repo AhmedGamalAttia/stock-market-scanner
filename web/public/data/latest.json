@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-22T01:44:35+00:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-22T12:54:32+00:00",
   "strategy": "kalman_ma200",
   "strategy_label_ar": "كالمان سوبرترند + فلتر متوسط 200",
   "buys": [],
@@ -26,12 +26,12 @@
       ],
       "shares": 65,
       "shares_open": 65,
-      "last_close": 37.23,
-      "change_pct": -5.48,
-      "stop_distance_pct": 10.56,
-      "unrealized_pnl": -150.08,
-      "unrealized_r": -0.38,
-      "bars_held": 26,
+      "last_close": 36.95,
+      "change_pct": -6.19,
+      "stop_distance_pct": 9.88,
+      "unrealized_pnl": -168.21,
+      "unrealized_r": -0.42,
+      "bars_held": 27,
       "pending_exit": null,
       "note_ar": "مركز مفتوح"
     },
@@ -56,12 +56,12 @@
       ],
       "shares": 134,
       "shares_open": 89,
-      "last_close": 21.6,
-      "change_pct": 11.34,
-      "stop_distance_pct": 23.94,
-      "unrealized_pnl": 247.46,
-      "unrealized_r": 0.62,
-      "bars_held": 31,
+      "last_close": 21.29,
+      "change_pct": 9.74,
+      "stop_distance_pct": 22.83,
+      "unrealized_pnl": 219.98,
+      "unrealized_r": 0.55,
+      "bars_held": 32,
       "pending_exit": null,
       "note_ar": "تحقق الهدف 1 — بيع جزء من المركز"
     },
@@ -86,35 +86,15 @@
       ],
       "shares": 18,
       "shares_open": 18,
-      "last_close": 145.51,
-      "change_pct": 1.76,
-      "stop_distance_pct": 16.83,
-      "unrealized_pnl": 34.7,
-      "unrealized_r": 0.09,
-      "bars_held": 24,
+      "last_close": 145.85,
+      "change_pct": 1.99,
+      "stop_distance_pct": 17.02,
+      "unrealized_pnl": 40.8,
+      "unrealized_r": 0.1,
+      "bars_held": 25,
       "pending_exit": null,
       "note_ar": "مركز مفتوح"
     }
   ],
-  "exits": [
-    {
-      "id": "UEFM-2026-09-29",
-      "symbol": "UEFM",
-      "name_ar": "صعيد مصر لمطاحن الدقيق",
-      "entry_date": "2026-09-30",
-      "entry": 509.46,
-      "exit_date": "2026-12-20",
-      "exit_price": 445.26,
-      "reason": "trend_flip",
-      "reason_ar": "انقلب الاتجاه لهابط",
-      "realized_pnl": -204.06,
-      "realized_r": -0.609,
-      "bars_held": 55,
-      "tp_hit": [
-        false,
-        false,
-        false
-      ]
-    }
-  ]
+  "exits": []
 }
