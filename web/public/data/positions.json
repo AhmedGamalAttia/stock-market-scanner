@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T23:07:56+00:00",
+  "updated": "2026-12-28T14:43:12+00:00",
   "positions": [
     {
       "id": "EFID-2026-11-04",
@@ -20,29 +20,35 @@
       ],
       "tp_hit": [
         true,
-        false,
+        true,
         false
       ],
       "shares": 134,
-      "shares_open": 89,
+      "shares_open": 44,
       "risk_egp": 397.98,
       "max_hold": null,
-      "bars_held": 35,
-      "high_water": 22.200000762939453,
+      "bars_held": 36,
+      "high_water": 22.450000762939453,
       "exits": [
         {
           "date": "2026-11-16",
           "price": 20.88,
           "shares": 45,
           "reason": "tp1"
+        },
+        {
+          "date": "2026-12-27",
+          "price": 22.37,
+          "shares": 45,
+          "reason": "tp2"
         }
       ],
       "pending_exit": null,
-      "last_evaluated": "2026-12-24",
-      "last_close": 22.14,
-      "unrealized_pnl": 295.33,
-      "unrealized_r": 0.74,
-      "note_ar": "تحقق الهدف 1 — بيع جزء من المركز"
+      "last_evaluated": "2026-12-27",
+      "last_close": 22.11,
+      "unrealized_pnl": 300.83,
+      "unrealized_r": 0.76,
+      "note_ar": "تحقق الهدف 2 — بيع جزء من المركز"
     },
     {
       "id": "CIRA-2026-11-11",
@@ -70,14 +76,14 @@
       "shares_open": 65,
       "risk_egp": 395.85,
       "max_hold": null,
-      "bars_held": 30,
+      "bars_held": 31,
       "high_water": 40.11000061035156,
       "exits": [],
       "pending_exit": null,
-      "last_evaluated": "2026-12-24",
-      "last_close": 36.76,
-      "unrealized_pnl": -180.51,
-      "unrealized_r": -0.46,
+      "last_evaluated": "2026-12-27",
+      "last_close": 37.17,
+      "unrealized_pnl": -153.96,
+      "unrealized_r": -0.39,
       "note_ar": "مركز مفتوح"
     },
     {
@@ -106,14 +112,14 @@
       "shares_open": 18,
       "risk_egp": 395.64,
       "max_hold": null,
-      "bars_held": 28,
+      "bars_held": 29,
       "high_water": 147.4499969482422,
       "exits": [],
       "pending_exit": null,
-      "last_evaluated": "2026-12-24",
-      "last_close": 144.85,
-      "unrealized_pnl": 22.87,
-      "unrealized_r": 0.06,
+      "last_evaluated": "2026-12-27",
+      "last_close": 143.02,
+      "unrealized_pnl": -9.94,
+      "unrealized_r": -0.03,
       "note_ar": "مركز مفتوح"
     }
   ]
