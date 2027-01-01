@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T13:16:14+00:00",
+  "generated_at": "2027-01-01T14:40:06+00:00",
   "period": {
     "from": "2021-08-29",
-    "to": "2026-12-24",
-    "in_sample_until": "2025-05-29"
+    "to": "2026-12-31",
+    "in_sample_until": "2025-06-03"
   },
   "selection_rule": "اختيار مثبّت يدوياً: kalman_ma200 (استقرار ونسبة نجاح أعلى للمبتدئ) — الاختيار التلقائى بالعائد/التراجع كان: kalman_ride",
   "recommended": "kalman_ma200",
@@ -12,133 +12,133 @@
       "strategy": "current_scoring",
       "label_ar": "نظام النقاط (اختراق + MACD + تقاطع ذهبى)",
       "full": {
-        "n_trades": 1236,
-        "win_rate": 0.5154,
-        "avg_r": 0.064,
-        "profit_factor": 1.14,
-        "total_pnl": 23658.69
+        "n_trades": 1237,
+        "win_rate": 0.515,
+        "avg_r": 0.063,
+        "profit_factor": 1.13,
+        "total_pnl": 23370.54
       },
       "out_of_sample": {
-        "n_trades": 370,
-        "win_rate": 0.4973,
-        "avg_r": -0.039,
-        "profit_factor": 0.98,
-        "total_pnl": -880.48
+        "n_trades": 365,
+        "win_rate": 0.4986,
+        "avg_r": -0.035,
+        "profit_factor": 0.99,
+        "total_pnl": -527.57
       },
       "portfolio_full": {
-        "total_pnl": 4053.81,
+        "total_pnl": 4052.18,
         "cagr_pct": 0.036,
         "max_drawdown_pct": 0.3413,
         "n_trades": 529,
-        "skipped_signals": 707
+        "skipped_signals": 708
       },
       "portfolio_oos": {
-        "total_pnl": -325.35,
-        "cagr_pct": -0.0104,
-        "max_drawdown_pct": 0.2494,
-        "n_trades": 165,
-        "skipped_signals": 205
+        "total_pnl": -14.4,
+        "cagr_pct": -0.0005,
+        "max_drawdown_pct": 0.2465,
+        "n_trades": 162,
+        "skipped_signals": 203
       },
-      "oos_calmar": -0.04
+      "oos_calmar": -0.0
     },
     {
       "strategy": "kalman_supertrend",
       "label_ar": "كالمان سوبرترند (هيثم شريف)",
       "full": {
         "n_trades": 415,
-        "win_rate": 0.5904,
-        "avg_r": 0.158,
-        "profit_factor": 1.57,
-        "total_pnl": 26612.42
+        "win_rate": 0.588,
+        "avg_r": 0.155,
+        "profit_factor": 1.56,
+        "total_pnl": 26187.8
       },
       "out_of_sample": {
-        "n_trades": 139,
-        "win_rate": 0.518,
-        "avg_r": 0.022,
-        "profit_factor": 1.06,
-        "total_pnl": 1143.4
+        "n_trades": 138,
+        "win_rate": 0.5217,
+        "avg_r": 0.026,
+        "profit_factor": 1.08,
+        "total_pnl": 1404.38
       },
       "portfolio_full": {
-        "total_pnl": 7861.78,
-        "cagr_pct": 0.0669,
-        "max_drawdown_pct": 0.1077,
+        "total_pnl": 8145.4,
+        "cagr_pct": 0.069,
+        "max_drawdown_pct": 0.1005,
         "n_trades": 150,
         "skipped_signals": 265
       },
       "portfolio_oos": {
-        "total_pnl": -671.16,
-        "cagr_pct": -0.0216,
-        "max_drawdown_pct": 0.1482,
-        "n_trades": 51,
+        "total_pnl": 54.12,
+        "cagr_pct": 0.0018,
+        "max_drawdown_pct": 0.1328,
+        "n_trades": 50,
         "skipped_signals": 88
       },
-      "oos_calmar": -0.15
+      "oos_calmar": 0.01
     },
     {
       "strategy": "kalman_ma200",
       "label_ar": "كالمان سوبرترند + فلتر متوسط 200",
       "full": {
         "n_trades": 267,
-        "win_rate": 0.6292,
-        "avg_r": 0.225,
-        "profit_factor": 1.9,
-        "total_pnl": 23846.75
+        "win_rate": 0.633,
+        "avg_r": 0.227,
+        "profit_factor": 1.91,
+        "total_pnl": 24039.37
       },
       "out_of_sample": {
         "n_trades": 99,
-        "win_rate": 0.5253,
-        "avg_r": 0.057,
-        "profit_factor": 1.17,
-        "total_pnl": 2184.49
+        "win_rate": 0.5354,
+        "avg_r": 0.071,
+        "profit_factor": 1.22,
+        "total_pnl": 2722.94
       },
       "portfolio_full": {
-        "total_pnl": 11402.35,
-        "cagr_pct": 0.1075,
-        "max_drawdown_pct": 0.1015,
-        "n_trades": 132,
-        "skipped_signals": 135
+        "total_pnl": 11940.43,
+        "cagr_pct": 0.1118,
+        "max_drawdown_pct": 0.0886,
+        "n_trades": 131,
+        "skipped_signals": 136
       },
       "portfolio_oos": {
-        "total_pnl": -380.9,
-        "cagr_pct": -0.0122,
-        "max_drawdown_pct": 0.1532,
-        "n_trades": 49,
-        "skipped_signals": 50
+        "total_pnl": 496.7,
+        "cagr_pct": 0.0165,
+        "max_drawdown_pct": 0.1316,
+        "n_trades": 48,
+        "skipped_signals": 51
       },
-      "oos_calmar": -0.08
+      "oos_calmar": 0.13
     },
     {
       "strategy": "kalman_ride",
       "label_ar": "كالمان سوبرترند — ركوب الاتجاه بدون أهداف",
       "full": {
         "n_trades": 415,
-        "win_rate": 0.4482,
-        "avg_r": 1.023,
-        "profit_factor": 3.65,
-        "total_pnl": 163996.28
+        "win_rate": 0.4458,
+        "avg_r": 1.021,
+        "profit_factor": 3.63,
+        "total_pnl": 163583.8
       },
       "out_of_sample": {
-        "n_trades": 139,
-        "win_rate": 0.3597,
-        "avg_r": 0.477,
-        "profit_factor": 1.95,
-        "total_pnl": 23789.09
+        "n_trades": 138,
+        "win_rate": 0.3551,
+        "avg_r": 0.484,
+        "profit_factor": 1.97,
+        "total_pnl": 23965.4
       },
       "portfolio_full": {
-        "total_pnl": 23067.3,
-        "cagr_pct": 0.1609,
-        "max_drawdown_pct": 0.0804,
+        "total_pnl": 23212.85,
+        "cagr_pct": 0.1616,
+        "max_drawdown_pct": 0.0805,
         "n_trades": 100,
         "skipped_signals": 315
       },
       "portfolio_oos": {
-        "total_pnl": 2294.69,
-        "cagr_pct": 0.0719,
-        "max_drawdown_pct": 0.1358,
-        "n_trades": 33,
+        "total_pnl": 2879.14,
+        "cagr_pct": 0.094,
+        "max_drawdown_pct": 0.1283,
+        "n_trades": 32,
         "skipped_signals": 106
       },
-      "oos_calmar": 0.53
+      "oos_calmar": 0.73
     }
   ]
 }
