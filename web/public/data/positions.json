@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T00:53:02+00:00",
+  "updated": "2027-01-01T13:52:58+00:00",
   "positions": [
     {
       "id": "EFID-2026-11-04",
@@ -27,8 +27,8 @@
       "shares_open": 44,
       "risk_egp": 397.98,
       "max_hold": null,
-      "bars_held": 39,
-      "high_water": 23.100000381469727,
+      "bars_held": 40,
+      "high_water": 23.3799991607666,
       "exits": [
         {
           "date": "2026-11-16",
@@ -44,10 +44,10 @@
         }
       ],
       "pending_exit": null,
-      "last_evaluated": "2026-12-30",
-      "last_close": 22.85,
-      "unrealized_pnl": 333.26,
-      "unrealized_r": 0.84,
+      "last_evaluated": "2026-12-31",
+      "last_close": 23.36,
+      "unrealized_pnl": 355.61,
+      "unrealized_r": 0.89,
       "note_ar": "تحقق الهدف 2 — بيع جزء من المركز"
     },
     {
@@ -76,14 +76,14 @@
       "shares_open": 65,
       "risk_egp": 395.85,
       "max_hold": null,
-      "bars_held": 34,
+      "bars_held": 35,
       "high_water": 40.11000061035156,
       "exits": [],
       "pending_exit": null,
-      "last_evaluated": "2026-12-30",
-      "last_close": 38.48,
-      "unrealized_pnl": -69.15,
-      "unrealized_r": -0.17,
+      "last_evaluated": "2026-12-31",
+      "last_close": 38.73,
+      "unrealized_pnl": -52.97,
+      "unrealized_r": -0.13,
       "note_ar": "مركز مفتوح"
     },
     {
@@ -112,14 +112,14 @@
       "shares_open": 18,
       "risk_egp": 395.64,
       "max_hold": null,
-      "bars_held": 32,
-      "high_water": 147.99000549316406,
+      "bars_held": 33,
+      "high_water": 151.0,
       "exits": [],
       "pending_exit": null,
-      "last_evaluated": "2026-12-30",
-      "last_close": 147.99,
-      "unrealized_pnl": 79.16,
-      "unrealized_r": 0.2,
+      "last_evaluated": "2026-12-31",
+      "last_close": 149.11,
+      "unrealized_pnl": 99.24,
+      "unrealized_r": 0.25,
       "note_ar": "مركز مفتوح"
     }
   ]
