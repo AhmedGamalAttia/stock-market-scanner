@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2027-01-01T21:55:26+00:00",
+  "generated_at": "2027-01-02T00:53:10+00:00",
   "strategy": "kalman_ma200",
   "strategy_label_ar": "كالمان سوبرترند + فلتر متوسط 200",
   "buys": [],
